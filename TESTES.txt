@@ -1,0 +1,124 @@
+TAP version 13
+# Subtest: contrato válido
+ok 1 - contrato válido
+  ---
+  duration_ms: 2.893144
+  type: 'test'
+  ...
+# Subtest: rejeita telefone 5500999990000
+ok 2 - rejeita telefone 5500999990000
+  ---
+  duration_ms: 1.369656
+  type: 'test'
+  ...
+# Subtest: rejeita fonte 
+ok 3 - rejeita fonte 
+  ---
+  duration_ms: 0.384918
+  type: 'test'
+  ...
+# Subtest: rejeita presenca 7
+ok 4 - rejeita presenca 7
+  ---
+  duration_ms: 0.544678
+  type: 'test'
+  ...
+# Subtest: rejeita presenca 30
+ok 5 - rejeita presenca 30
+  ---
+  duration_ms: 0.422705
+  type: 'test'
+  ...
+# Subtest: rejeita consentimento true
+ok 6 - rejeita consentimento true
+  ---
+  duration_ms: 0.29335
+  type: 'test'
+  ...
+# Subtest: rejeita retorno 2099-01-01
+ok 7 - rejeita retorno 2099-01-01
+  ---
+  duration_ms: 0.36624
+  type: 'test'
+  ...
+# Subtest: rejeita mensagem Garantimos resultados
+ok 8 - rejeita mensagem Garantimos resultados
+  ---
+  duration_ms: 0.211708
+  type: 'test'
+  ...
+# Subtest: rejeita status Fechado
+ok 9 - rejeita status Fechado
+  ---
+  duration_ms: 0.45945
+  type: 'test'
+  ...
+# Subtest: limites
+ok 10 - limites
+  ---
+  duration_ms: 0.47941
+  type: 'test'
+  ...
+# Subtest: datas
+ok 11 - datas
+  ---
+  duration_ms: 0.175714
+  type: 'test'
+  ...
+# Subtest: bloqueio
+ok 12 - bloqueio
+  ---
+  duration_ms: 0.437577
+  type: 'test'
+  ...
+# Subtest: duplicidade
+ok 13 - duplicidade
+  ---
+  duration_ms: 0.397297
+  type: 'test'
+  ...
+# Subtest: filial compartilhada
+ok 14 - filial compartilhada
+  ---
+  duration_ms: 2.895246
+  type: 'test'
+  ...
+# Subtest: vazio
+ok 15 - vazio
+  ---
+  duration_ms: 0.08602
+  type: 'test'
+  ...
+# Subtest: migração conserva original e revoga autorização ativa
+ok 16 - migração conserva original e revoga autorização ativa
+  ---
+  duration_ms: 0.160872
+  type: 'test'
+  ...
+# Subtest: fonte não executável
+ok 17 - fonte não executável
+  ---
+  duration_ms: 0.133601
+  type: 'test'
+  ...
+# Subtest: campos extras
+ok 18 - campos extras
+  ---
+  duration_ms: 0.14649
+  type: 'test'
+  ...
+# Subtest: qualificação com evidência
+ok 19 - qualificação com evidência
+  ---
+  duration_ms: 1.300923
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 97.001
